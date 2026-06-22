@@ -11,19 +11,6 @@ Interactive Gyroid Infill Explorer
 The gyroid story is deeply mathematical. Reading about mean curvature, Euler characteristics, and associate families is one thing  *seeing* them respond to your input is another. This widget exists so that when you read the phrase "every layer is a different cross-section of the same 3D surface," you can immediately drag a slider and watch it happen. It turns abstract equations into something you can touch.
 
 ---
-
-## Title
-
-**Triply Periodic Minimal Surface Explorer**
-
----
-
-## One-line description
-
-> Drag two sliders to explore how a single equation — `sin(x)cos(y) + sin(y)cos(z) + sin(z)cos(x) = t` carves all of space into two interlocked labyrinths and becomes the infill inside your 3D prints.
-
----
-
 ## The Two Sliders
 
 | Slider | What it controls | What changes on screen |
